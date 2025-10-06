@@ -11,7 +11,7 @@ const faqData = [
       "Our Platform brings together the world’s most powerful AI models — Grok 4, ChatGPT 5, Gemini 2.5 Pro, DeepSeek, Claude Sonnet 4, and Perplexity Sonar Pro — in one place. Instead of juggling multiple subscriptions and browser tabs, you get all answers side-by-side in a single chat window, plus exclusive features like Prompt Enhancer and Custom Projects",
   },
   {
-    question: "How does Pointer's AI code review work?",
+    question: "does Colab AI code review work on Phone?",
     answer:
       "Yes! You can use our platform in your mobile browser to access the platform anytime, anywhere",
   },
